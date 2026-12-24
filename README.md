@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amanverma9205756483@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/aman-verma-56130233b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Aman-Verma"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/Aman-Verma1260"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 </div>
@@ -91,9 +91,41 @@
 
 ---
 
+## 🧊 3D Contribution Graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Aman-Verma1260/Aman-Verma1260/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+</div>
+
+> ⚠️ **3D Graph Setup**: नीचे दिए गए Actions workflow को अपनी repo में जोड़ें, तभी यह ग्राफ़ बनेगा।
+
+---
+
+## ⏱️ WakaTime Coding Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00E5FF&text_color=ffffff" alt="WakaTime Stats" />
+</div>
+
+> ⚠️ **WakaTime Setup**: `YOUR_WAKATIME_USERNAME` को अपने WakaTime username से बदलें।
+
+---
+
+## 🎵 Spotify Now Playing
+
+<div align="center">
+  <a href="https://open.spotify.com/user/YOUR_SPOTIFY_ID">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_ID&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&bar_color=00E5FF&bar_color_cover=false" alt="Spotify Now Playing" />
+  </a>
+</div>
+
+> ⚠️ **Spotify Setup**: `YOUR_SPOTIFY_ID` को अपनी Spotify ID से बदलें।
+
+---
+
 <div align="center" style="background: #111827; padding: 20px; border-radius: 12px; color: #00C6FF;">
 
 ### ⭐️ From Aman Verma — Building robust, dynamic applications that solve real-world problems!
-<a href="https://github.com/Aman-Verma1260"><img src="https://img.shields.io/badge/GitHub-Aman--Verma-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://github.com/Aman-Verma1260"><img src="https://img.shields.io/badge/GitHub-Aman--Verma1260-181717?style=for-the-badge&logo=github" /></a>
 
 </div>
