@@ -97,17 +97,14 @@
   <img src="https://raw.githubusercontent.com/Aman-Verma1260/Aman-Verma1260/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
 </div>
 
-> ⚠️ **3D Graph Setup**: नीचे दिए गए Actions workflow को अपनी repo में जोड़ें, तभी यह ग्राफ़ बनेगा।
 
 ---
 
 ## ⏱️ WakaTime Coding Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00E5FF&text_color=ffffff" alt="WakaTime Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=https://wakatime.com/@6e806362-1ac2-4d36-83d4-0b44f38832de&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00E5FF&text_color=ffffff" alt="WakaTime Stats" />
 </div>
-
-> ⚠️ **WakaTime Setup**: `YOUR_WAKATIME_USERNAME` को अपने WakaTime username से बदलें।
 
 ---
 
@@ -118,8 +115,6 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_ID&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&bar_color=00E5FF&bar_color_cover=false" alt="Spotify Now Playing" />
   </a>
 </div>
-
-> ⚠️ **Spotify Setup**: `YOUR_SPOTIFY_ID` को अपनी Spotify ID से बदलें।
 
 ---
 
