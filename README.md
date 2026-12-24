@@ -113,7 +113,7 @@
 <div align="center">
 
 <a href="https://open.spotify.com/user/31ikiws5dz4ljxn6quhieuf2r3gm">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ikiws5dz4ljxn6quhieuf2r3gm&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=00E5FF&bar_color_cover=false" alt="Spotify Now Playing" />
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ikiws5dz4ljxn6quhieuf2r3gm&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=00E5FF&bar_color_cover=false" alt="Spotify Now Playing" />
 </a>
 
 </div>
