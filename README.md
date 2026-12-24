@@ -103,7 +103,7 @@
 ## ⏱️ WakaTime Coding Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=https://wakatime.com/@6e806362-1ac2-4d36-83d4-0b44f38832de&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00E5FF&text_color=ffffff" alt="WakaTime Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=6e806362-1ac2-4d36-83d4-0b44f38832de&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00E5FF&text_color=ffffff" alt="WakaTime Stats" />
 </div>
 
 ---
